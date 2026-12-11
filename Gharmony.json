@@ -3,7 +3,18 @@
   ],
   "protected_files": [
     "Interface.u",
-    "Interface.xdat"
+    "Interface.xdat",
+    "LineageEffect.u",
+    "lineageeffect2a.u",
+    "LineageEffect3a.u",
+    "LineageSkillEffect.u",
+    "skillgrp.dat",
+    "user.ini",
+    "staticmeshes/LineageEffectsStaticmeshes2.usx",
+    "LineageEffect3.u",
+    "SysTextures/LineageEffectsTextures2.utx",
+    "SysTextures/LineageEffectsTextures3.utx",
+    "SysTextures/LineageEffectsTextures4.utx"
 
     
   ],
