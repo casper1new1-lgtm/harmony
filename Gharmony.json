@@ -4,6 +4,8 @@
   ],
   "protected_files": [
     "Interface.u",
+    "L2.exe",
+    "L2.bin",
     "Interface.xdat",
     "LineageEffect.u",
     "lineageeffect2a.u",
