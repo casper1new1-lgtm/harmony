@@ -5,7 +5,11 @@
   "protected_files": [
     "Interface.u",
     "Interface.xdat",
-    "ogg.dll"
+    "ogg.dll",
+    "l2ui.dll",
+    "npkscrypt.dll",
+    "Vmfx.dll",
+    "Window.dll"
 
     
   ],
