@@ -4,75 +4,17 @@
   ],
   "protected_files": [
     "Interface.u",
-    "L2.exe",
-    "L2.bin",
-    "Interface.xdat",
-    "LineageEffect.u",
-    "lineageeffect2a.u",
-    "LineageEffect3a.u",
-    "LineageSkillEffect.u",
-    "skillgrp.dat",
-    "user.ini",
-    "staticmeshes/LineageEffectsStaticmeshes2.usx",
-    "LineageEffect3.u",
-    "SysTextures/LineageEffectsTextures2.utx",
-    "SysTextures/LineageEffectsTextures3.utx",
-    "SysTextures/LineageEffectsTextures4.utx"
+    "Interface.xdat"
 
     
   ],
   "files": [
-    {
-      "name": "system/LineageEffect.u",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect.u",
-      "sha256": "17173f7366bf9095796fc636a210f828d1071dec267c6912c85b08275bda8ad4"
-    },
-    {
-      "name": "system/lineageeffect2a.u",
-      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/lineageeffect2a.u"
-    },
-    {
-      "name": "system/LineageEffect3a.u",
-      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageEffect3a.u"
-    },
-    {
-      "name": "system/LineageSkillEffect.u",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageSkillEffect.u"
-    },
-    {
-      "name": "system/skillgrp.dat",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/skillgrp.dat"
-    },
+
     {
       "name": "system/user.ini",
       "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/user.ini"
-    },
-    {
-      "name": "staticmeshes/LineageEffectsStaticmeshes2.usx",
-      "url": "https://github.com/casper1new1-lgtm/amerika/releases/download/new/LineageEffectsStaticmeshes2.usx",
-      "sha256": "54900bcb78d3a19fdfbd201ecf446986e5b8848963f3b1cda9affae8a5729b7a"
-    },
-    {
-      "name": "Systextures/Somik.utx",
-      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/Somik.utx"
-    },
-    {
-      "name": "system/LineageEffect3.u",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect3.u"
-    },
-    {
-      "name": "SysTextures/LineageEffectsTextures3.utx",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures3.utx"
-    },
-    {
-      "name": "SysTextures/LineageEffectsTextures4.utx",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures4.utx"
-    },
-    {
-      "name": "SysTextures/LineageEffectsTextures2.utx",
-      "url": "https://github.com/casper1new1-lgtm/H5new/releases/download/new/LineageEffectsTextures2.utx",
-      "sha256": "494ab45fc745cd1ec457695f9dddd2097dfeb23fc69c29240f8588776db92aa2"
     }
+   
 
     
   ]
