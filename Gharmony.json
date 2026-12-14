@@ -4,7 +4,8 @@
   ],
   "protected_files": [
     "Interface.u",
-    "Interface.xdat"
+    "Interface.xdat",
+    "ogg.dll"
 
     
   ],
